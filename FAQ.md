@@ -1,5 +1,5 @@
 
-[How do you assess 'active listening and attention in class'?]
+[[How do you assess 'active listening and attention in class'?]]
 
 [How do you assess the 'collaborative reading/annotation' portion?]
 
