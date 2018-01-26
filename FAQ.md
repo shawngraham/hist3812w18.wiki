@@ -7,6 +7,10 @@
 
 [[How do I submit the digital artefact portion of the module's work?]]
 
+[[What is paradata?]]
+
+[[What citation style should I use?]]
+
 [[What are your office hours?]]
 
 [[How do I book a computer in the Underhill Research Room in the History Department?]]
