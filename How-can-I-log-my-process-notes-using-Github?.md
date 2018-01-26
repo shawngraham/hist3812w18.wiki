@@ -13,3 +13,9 @@ Here's a screenshot from another class of mine demonstrating this:
 ![](https://raw.githubusercontent.com/shawngraham/dhcu-notebook-example/master/devlog/2.png)
 
 ![](https://raw.githubusercontent.com/shawngraham/dhcu-notebook-example/master/devlog/3.png)
+
+![](https://raw.githubusercontent.com/shawngraham/dhcu-notebook-example/master/devlog/4.png)
+
+![](https://raw.githubusercontent.com/shawngraham/dhcu-notebook-example/master/devlog/5.png)
+
+![](https://raw.githubusercontent.com/shawngraham/dhcu-notebook-example/master/devlog/6.png)
