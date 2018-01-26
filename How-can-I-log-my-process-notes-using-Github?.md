@@ -11,4 +11,5 @@ Github will recognize that you want to have a subfolder called `regard3d` and wi
 Here's a screenshot from another class of mine demonstrating this:
 
 ![](https://raw.githubusercontent.com/shawngraham/dhcu-notebook-example/master/devlog/2.png)
-1[](https://raw.githubusercontent.com/shawngraham/dhcu-notebook-example/master/devlog/3.png)
+
+![](https://raw.githubusercontent.com/shawngraham/dhcu-notebook-example/master/devlog/3.png)
