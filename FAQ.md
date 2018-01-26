@@ -18,3 +18,5 @@
 [[Where is the 'collaborative note taking' page we use during lectures and discussion?]]
 
 [[Can I get a copy of your slides?]]
+
+[[Is there anything else I should read? What's cool?]]
