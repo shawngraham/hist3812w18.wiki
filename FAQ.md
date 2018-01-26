@@ -1,0 +1,12 @@
+
+[How do you assess 'active listening and attention in class'?]
+
+[How do you assess the 'collaborative reading/annotation' portion?]
+
+[How can I log my process notes using Github?]
+
+[How do I submit the digital artefact portion of the module's work?]
+
+[What are your office hours?]
+
+[How do I book a computer in the Underhill Research Room in the History Department?]
