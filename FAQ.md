@@ -22,4 +22,5 @@
 [[Is there anything else I should read? What's cool?]]
 
 For Module 1: [[How do I add metadata to my own pictures? I know I need this to use Regard3d to make my model]]
+
 For Module 1: [[What can my model be of, and does it have to be perfect?]]
