@@ -20,3 +20,5 @@
 [[Can I get a copy of your slides?]]
 
 [[Is there anything else I should read? What's cool?]]
+
+[[How do I add metadata to my own pictures? I know I need this to use Regard3d to make my model]]
