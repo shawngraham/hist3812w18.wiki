@@ -7,11 +7,10 @@ b) the database of cameras that Regard3d knows.
 
 ## Adding metadata to images
 1. Go to [https://www.sno.phy.queensu.ca/~phil/exiftool/index.html](https://www.sno.phy.queensu.ca/~phil/exiftool/index.html) and download the version of the Exiftool appropriate to your computer. 
-
-**Windows users** you need to fully extract the tool from the zipped download. **THEN** you need to rename the file to just `exiftool.exe`. When you extract it, the tool name is `exiftool(-k).exe`. Delete the `(-k)` in the file name. 
-You need to add data about the camera make, camera model, and focal length to the image files themselves **Move** the file `exiftool.exe` to the folder where your images are.
-
-**Mac users** Unzip if you need to, double click on the dmg file, follow the prompts. You're good to go.
+ - **Windows users** you need to fully extract the tool from the zipped download. **THEN** you need to rename the file to just `exiftool.exe`. When you extract it, the tool name is `exiftool(-k).exe`. Delete the `(-k)` in the file name. 
+ - You need to add data about the camera make, camera model, and focal length to the image files themselves -
+ - **Move** the file `exiftool.exe` to the folder where your images are.
+ - **Mac users** Unzip if you need to, double click on the dmg file, follow the prompts. You're good to go.
 
 2. Navigate to where your images are store. Windows users, search your machine for `command prompt`. Mac users, search your machine for `terminal`. Run that program. This opens up a window where you can type commands into your computer. You use the `cd` command to 'change directories', followed by the exact location (path) of your images. On a PC it'll probably look something like `cd c:\users\yourname\documents\myimages`.  When you're in the location, `dir` will show you everything in that director. Mac users, the command `ls` will list the directory contents. Make sure you're in the right location, (and windows users, that `exiftool.exe` is in that directory).
 
