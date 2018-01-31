@@ -26,6 +26,8 @@
 
 ### Questions about specific module issues
 
-For Module 1: [[How do I add metadata to my own pictures? I know I need this to use Regard3d to make my model]]
+#### Module 1
 
-For Module 1: [[What can my model be of, and does it have to be perfect?]]
+[[How do I add metadata to my own pictures? I know I need this to use Regard3d to make my model]]
+
+[[What can my model be of, and does it have to be perfect?]]
