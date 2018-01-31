@@ -1,15 +1,18 @@
+### Questions about Assessment
 
 [[How do you assess 'active listening and attention in lectures'?]]
 
 [[How do you assess the 'collaborative reading/annotation' portion?]]
 
+[[What is paradata?]]
+
+[[What citation style should I use?]]
+
 [[How can I log my process notes using Github?]]
 
 [[How do I submit the digital artefact portion of the module's work?]]
 
-[[What is paradata?]]
-
-[[What citation style should I use?]]
+### Questions about Resources
 
 [[What are your office hours?]]
 
@@ -20,6 +23,8 @@
 [[Can I get a copy of your slides?]]
 
 [[Is there anything else I should read? What's cool?]]
+
+### Questions about specific module issues
 
 For Module 1: [[How do I add metadata to my own pictures? I know I need this to use Regard3d to make my model]]
 
