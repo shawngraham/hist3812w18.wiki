@@ -1,3 +1,7 @@
+### Things to share
+
+[[Is there anything else I should read? What's cool?]]
+
 ### Questions about Assessment
 
 [[How do you assess 'active listening and attention in lectures'?]]
@@ -21,8 +25,6 @@
 [[Where is the 'collaborative note taking' page we use during lectures and discussion?]]
 
 [[Can I get a copy of your slides?]]
-
-[[Is there anything else I should read? What's cool?]]
 
 ### Questions about specific module issues
 
