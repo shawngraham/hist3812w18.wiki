@@ -4,7 +4,7 @@ The theme is 'history as remix'. There are any number of historical or archaeolo
 
 ## The tools: 
 
-- twitterbot via cheapbotsdonequick.com to act as the public face of your museum
+- twitterbot via cheapbotsdonequick.com to act as the public voice of your museum
 - github pages to act as the 'home page' for your museum. Set up a new repository and add your group members to it. See [this help page](https://pages.github.com/) to get the pages set up. (Select 'project site' and follow those instructions).
 
 See the [[faq]] for help on setting up a twitterbot, or sonifying data, or remixing models.
