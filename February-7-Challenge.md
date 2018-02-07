@@ -2,7 +2,7 @@
 
 The theme is 'history as remix'. There are any number of historical or archaeological materials dispersed across the museums and collectors of the world. Could they be restored, reunited? What could that look like? Your task is to build an experience that dismembers the cultural collections on [sketchfab](http://sketchfab.com) and mixes something new, to reflect on themes discussed in class.
 
-This is a big challenge. There will be three teams. I'll buy donuts for the winning team. The winners will be chosen by whoever answers my poll on twitter after class is over.
+This is a big challenge. There will be three teams. I'll buy donuts for the winning team. The winners will be chosen by whoever answers my poll (voting) on twitter after class is over.
 
 ## The tools: 
 
