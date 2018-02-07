@@ -6,7 +6,7 @@ This is a big challenge. There will be three teams. I'll buy donuts for the winn
 
 ## The tools: 
 
-- twitterbot via cheapbotsdonequick.com to act as the public voice of your museum
+- twitterbot via cheapbotsdonequick.com to act as the public voice of your museum. It will tweet out at a minimum links to your 'artefacts' with associated info. It could also tweet notices of public events, etc.
 - github pages to act as the 'home page' for your museum. Set up a new repository and add your group members to it. See [this help page](https://pages.github.com/) to get the pages set up. (Select 'project site' and follow those instructions).
 
 See the [[faq]] for help on setting up a twitterbot, or sonifying data, or remixing models.
