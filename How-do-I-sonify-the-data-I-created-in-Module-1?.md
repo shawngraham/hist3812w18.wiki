@@ -41,3 +41,6 @@ Then, click along the top of the menu bar (next item: pitch mapping) and play wi
 
 Congratulations! You've turned a physical object, via photogrammetry and sonified parameter mapping, into sound... 
 
+Now, is it _interesting_ music? You might want to grab data from a variety of points within the .obj file; in a way, these points all exist at t1 - the instant the computer draws them all together. Turning them into sound adds history to them again, unfurling the structure of the object as you listen... so who's to say it's wrong to jump around and grab the bits that sound most interesting, patching them together?
+
+(pro tip: grab as much of the values as you want and paste into a new file. Search and replace for one space, replacing with a comma. Save as a .csv file. Then open in excel; you can grab an entire column, paste it into a new text file, and paste commas where line breaks used to be. Then copy and paste into musicalgorithms).
