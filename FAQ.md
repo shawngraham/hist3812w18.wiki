@@ -33,3 +33,11 @@
 [[How do I add metadata to my own pictures? I know I need this to use Regard3d to make my model]]
 
 [[What can my model be of, and does it have to be perfect?]]
+
+#### Module 2
+
+[[How can I mix 3d models together?]]
+
+[[How do I sonify the data I created in Module 1?]]
+
+[[How do I build a twitterbot?]]
