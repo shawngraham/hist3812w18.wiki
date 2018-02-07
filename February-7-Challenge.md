@@ -1,6 +1,8 @@
 ## The challenge: Build a Museum
 
-The theme is 'history as remix'. There are any number of historical or archaeological materials dispersed across the museums and collectors of the world. Could they be restored, reunited? What could that look like? Your task is to build an experience that dismembers the cultural collections on [sketchfab](http://sketchfab.com) and mixes something new.
+The theme is 'history as remix'. There are any number of historical or archaeological materials dispersed across the museums and collectors of the world. Could they be restored, reunited? What could that look like? Your task is to build an experience that dismembers the cultural collections on [sketchfab](http://sketchfab.com) and mixes something new, to reflect on themes discussed in class.
+
+This is a big challenge. There will be three teams. I'll buy donuts for the winning team. The winners will be chosen by whoever answers my poll on twitter after class is over.
 
 ## The tools: 
 
@@ -13,7 +15,7 @@ See the [[faq]] for help on setting up a twitterbot, or sonifying data, or remix
 
 Who knows? Have a look at [the British Museum](http://www.britishmuseum.org/), [the MFA](http://www.mfa.org/), [the National Art Gallery](https://www.gallery.ca/) for inspiration.
 
-Use only artwork, 3d models, or other assets, that are labelled for reuse. Lovely hi-res photographs are available at [Unsplash](http://unsplash.com).
+Use only artwork, 3d models ([sketchfab](http://sketchfab.com)), or other assets, that are labelled for reuse. Lovely hi-res photographs are available at [Unsplash](http://unsplash.com). The source for all of these becomes part of the 'provenance' data, labels, for your collection.
 
 What kind of voice will your 'corporate' museum twitterbot account have? What is the theme of your museum? What guides your 'acquisitions' policy? 
 
