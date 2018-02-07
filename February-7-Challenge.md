@@ -15,7 +15,7 @@ See the [[faq]] for help on setting up a twitterbot, or sonifying data, or remix
 
 Who knows? Have a look at [the British Museum](http://www.britishmuseum.org/), [the MFA](http://www.mfa.org/), [the National Art Gallery](https://www.gallery.ca/) for inspiration.
 
-Use only artwork, 3d models ([sketchfab](http://sketchfab.com)), or other assets, that are labelled for reuse. Lovely hi-res photographs are available at [Unsplash](http://unsplash.com). The source for all of these becomes part of the 'provenance' data, labels, for your collection.
+Use only artwork, 3d models ([sketchfab](http://sketchfab.com)), or other assets, that are labelled for reuse. Lovely hi-res photographs are available at [Unsplash](http://unsplash.com). The metadata for all of these becomes part of the 'provenance' data, labels, for your collection.
 
 What kind of voice will your 'corporate' museum twitterbot account have? What is the theme of your museum? What guides your 'acquisitions' policy? 
 
