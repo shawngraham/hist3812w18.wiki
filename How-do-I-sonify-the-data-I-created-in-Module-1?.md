@@ -31,4 +31,13 @@ Now, a simple way to sonify data is to 'parameter map' the values against the 88
 0.829247,0.831660,0.826812,0.971545,0.826940,0.971443
 6.381368,6.382035,6.381328,6.412845,6.380407,6.413640
 ```
+This is the data we're going to enter into [MusicAlgorithms](http://www.musicalgorithms.org/3.2/), a web-based tool for turning data into music. Open that site in a new window. Under 'number of voices' select 3. 
+
+Click on 'pitch input'. There are three boxes. Click the wrench icon on the first box. In the pop up, delete the existing data and put in your first line of data. The click the 'decimals' button. Hit the 'round' button. All your values change to zero! Paste your data in again, and move the decimal so that `0.283188` becomes `28`. Do this for all your values for that first line: ```28.3188,28.3119,28.2332,26.8454,28.4053,26.6513``. Hit the 'round' button. Hit 'apply'. Voice 1 now has ```28,28,28,27,28,27``` in it.
+
+Do the same for the next two voices. 
+
+Then, click along the top of the menu bar (next item: pitch mapping) and play with the different options. Go along the top until you get to 'play'. At that point, you can download your sound as a .midi file.
+
+Congratulations! You've turned a physical object, via photogrammetry and sonified parameter mapping, into sound... 
 
