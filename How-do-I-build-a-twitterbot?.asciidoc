@@ -26,9 +26,23 @@ Everything between the `{` and `}` is the source code for your bot. Consider thi
 
 ```
 
-When this bot tweets, it looks at the `origin`, and tweets the phrase between the quotation marks. If there was a second phrase, eg 
+When this bot tweets, it looks at the `origin`, and tweets the phrase between the quotation marks. It might tweet out,
 
-```"#name# the #occupation#","The #occupation# is friends with #name#``` there would be a 50/50 chance that the tweet would be that second phrase. Your bot always builds your tweet from the "origin" key.
+```Bertram the soldier```
+
+or
+
+```Arabella the baker```
+
+or
+
+```Arabella the wizard```
+
+If there was a second phrase, eg 
+
+```"#name# the #occupation#","The #occupation# is friends with #name#``` 
+
+there would be a 50/50 chance that the tweet would be that second phrase. Your bot always builds your tweet from the "origin" key.
 
 To add more complexity to this bot, you would add more keys - the words between `#` marks - and add lists. A handy tool for making lists in the right format is [delim](http://delim.co/#).
 
