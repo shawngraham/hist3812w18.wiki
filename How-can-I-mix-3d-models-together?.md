@@ -9,3 +9,8 @@ Meshlab is not easy to work with. You should search for tutorials and so on for 
 Here is a [MeshMixer tutorial](https://pinshape.com/blog/10-easy-steps-remixing-3d-designs/)
 
 Here is a [Meshlab tutorial](http://www.instructables.com/id/Using-Meshlab-to-Clean-and-Assemble-Laser-Scan-Dat/)
+
+---
+It occurs to me that MeshMixer is the better tool for us to use, because it envisions the ultimate aim of your mixing to be a 3d print (which is what we do in module 4). 
+
+If you find that your computer runs slow when trying to work with MeshMixer, it could be because your model is _too complex_. That is, it has too many triangles (faces). You can reduce the number of triangles significantly without degrading the final product; this has the effect of making it easier to manipulate/edit/change your model. To reduce the triangles, [see this tutorial](https://re3d.org/reduce-stl-triangles-using-autodesk-meshmixer).
