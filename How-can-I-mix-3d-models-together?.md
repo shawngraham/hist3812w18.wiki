@@ -17,11 +17,4 @@ If you find that your computer runs slow when trying to work with MeshMixer, it 
 
 The following was accomplished with MeshMixer and two models from the British Museum:
 
-<div class="sketchfab-embed-wrapper"><iframe width="640" height="480" src="https://sketchfab.com/models/915f9afdaa334c5cbc6d04c2eb535833/embed" frameborder="0" allowvr allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" onmousewheel=""></iframe>
-
-<p style="font-size: 13px; font-weight: normal; margin: 5px; color: #4A4A4A;">
-    <a href="https://sketchfab.com/models/915f9afdaa334c5cbc6d04c2eb535833?utm_medium=embed&utm_source=website&utm_campain=share-popup" target="_blank" style="font-weight: bold; color: #1CAAD9;">Roman Woman in the Well</a>
-    by <a href="https://sketchfab.com/electricarchaeo?utm_medium=embed&utm_source=website&utm_campain=share-popup" target="_blank" style="font-weight: bold; color: #1CAAD9;">electricarchaeo</a>
-    on <a href="https://sketchfab.com?utm_medium=embed&utm_source=website&utm_campain=share-popup" target="_blank" style="font-weight: bold; color: #1CAAD9;">Sketchfab</a>
-</p>
-</div>
+https://sketchfab.com/models/915f9afdaa334c5cbc6d04c2eb535833
