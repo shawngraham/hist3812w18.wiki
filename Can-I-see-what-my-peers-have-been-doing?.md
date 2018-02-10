@@ -10,5 +10,11 @@ Yes.
 
 [https://github.com/matthardy0/Notebook](https://github.com/matthardy0/Notebook)
 
-[https://github.com/KurtGrunsky/Notebook](https://github.com/KurtGrunsky/Notebook)
+[https://github.com/KurtGrunsky/Notebook](https://github.com/KurtGrunsky/Notebook) sketchfab [https://sketchfab.com/models/d4c37708d2ca42d588e1fea1fab65e9d](https://sketchfab.com/models/d4c37708d2ca42d588e1fea1fab65e9d)
+
+[https://github.com/kathymak/](https://github.com/kathymak)
+
+[https://github.com/merandanolan](https://github.com/merandanolan/Notebook) sketchfab [https://sketchfab.com/models/adf062d77eda437fb593649305fc7859](https://sketchfab.com/models/adf062d77eda437fb593649305fc7859)
+
+[https://github.com/santanabellantoni/](https://github.com/santanabellantoni/)
 
