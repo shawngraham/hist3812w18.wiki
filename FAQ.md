@@ -1,5 +1,7 @@
 ### Things to share
 
+[[Can I see what my peers have been doing?]]
+
 [[Is there anything else I should read? What's cool?]]
 
 ### Questions about Assessment
