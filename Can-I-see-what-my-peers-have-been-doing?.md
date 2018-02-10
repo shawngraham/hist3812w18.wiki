@@ -16,5 +16,5 @@ Yes.
 
 [https://github.com/merandanolan](https://github.com/merandanolan/Notebook) sketchfab [https://sketchfab.com/models/adf062d77eda437fb593649305fc7859](https://sketchfab.com/models/adf062d77eda437fb593649305fc7859)
 
-[https://github.com/santanabellantoni/](https://github.com/santanabellantoni/)
+[https://github.com/santanabellantoni/](https://github.com/santanabellantoni/) sketchfab [https://skfb.ly/6wtSF](https://skfb.ly/6wtSF)
 
