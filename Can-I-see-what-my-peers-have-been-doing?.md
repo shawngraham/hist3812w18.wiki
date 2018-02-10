@@ -1,4 +1,4 @@
-Yes.
+Yes. In no particular order: 
 
 [https://github.com/Harsync/DIGH3812](https://github.com/Harsync/DIGH3812). Sketchfab [https://sketchfab.com/Harsync](https://sketchfab.com/Harsync)
 
@@ -18,3 +18,16 @@ Yes.
 
 [https://github.com/santanabellantoni/](https://github.com/santanabellantoni/) sketchfab [https://skfb.ly/6wtSF](https://skfb.ly/6wtSF)
 
+[https://github.com/rileyweymann](https://github.com/rileyweymann) sketchfab [https://sketchfab.com/models/92b14572944b4654b352ffa39130dfb3](https://sketchfab.com/models/92b14572944b4654b352ffa39130dfb3)
+
+[https://github.com/Piespork/Notebook](https://github.com/Piespork/Notebook) sketchfab [https://sketchfab.com/models/15a1b981047649bbb55d11470419661d](https://sketchfab.com/models/15a1b981047649bbb55d11470419661d)
+
+[https://github.com/Robert-Oles/hist3812-Photogrammetry-](https://github.com/Robert-Oles/hist3812-Photogrammetry-) sketchfab [https://sketchfab.com/models/badb8744de6342d0b754e67ae71c13b9](https://sketchfab.com/models/badb8744de6342d0b754e67ae71c13b9)
+
+[https://github.com/margaretrussell](https://github.com/margaretrussell)
+
+[https://skfb.ly/6wtYB](https://skfb.ly/6wtYB)
+
+[https://github.com/EmileePetrie/Notebook/](https://github.com/EmileePetrie/Notebook/) sketchfab [https://sketchfab.com/models/9b017d0bf393415994656ea590e0eb83](https://sketchfab.com/models/9b017d0bf393415994656ea590e0eb83)
+
+[https://github.com/eliseanderson/](https://github.com/eliseanderson/) sketchfab [https://skfb.ly/6wtYN]( https://skfb.ly/6wtYN)
