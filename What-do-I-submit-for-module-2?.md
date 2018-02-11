@@ -1,6 +1,6 @@
 1. Give me the link to your Hypothesis account (either on the hypothesis website itself, or the Jon Udell Facet viewer for Hypothesis). FOR FULL MARKS you need to have a substantial number of annotations, which are a mix of your own observations and your responses to your peers.
 
-2. Give me evidence that what we discuss in class (or that I say whilst lecturing) is making a meaningful impact in your thinking. [see this prior guidance I provided](https://github.com/shawngraham/hist3812w18/wiki/How-do-you-assess-%27active-listening-and-attention-in-lectures%27%3F). Scans of your handwritten notes are find. 
+2. Give me evidence that what we discuss in class (or that I say whilst lecturing) is making a meaningful impact in your thinking. **Demonstrate this** by making meaningful connections in either your _paradata_ or other written parts of your digital object/thing.
 
 3. TAKE CLEAR NOTES on your process: what you're thinking, what you're doing, and why - a single file or a sequence of files organized in a folder is fine
 
