@@ -46,6 +46,14 @@
 
 [[Where can I upload sonified data - music?]]
 
+[[What do I submit for module 2?]]
+
+### Module 2
+
 [[How do I build a twitterbot?]]
 
-[[What do I submit for module 2?]]
+[[How do I build a 2d game?]]
+
+[[How can I build a 3d game and put my model(s) in it?]]
+
+[[How can I build an interactive fiction?]]
