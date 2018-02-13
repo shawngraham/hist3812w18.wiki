@@ -48,7 +48,7 @@
 
 [[What do I submit for module 2?]]
 
-### Module 2
+### Module 3
 
 [[How do I build a twitterbot?]]
 
