@@ -1,0 +1,1 @@
+I never have. But - [the DH Maker Bus](https://makerbus.blog/2018/01/19/building-a-diy-smartphone-hologram-projector-is-it-as-cool-as-the-internet-makes-it-look/) says it's pretty straightforward, so if you want to give that a try, I say go for it!
