@@ -7,3 +7,5 @@ F. Limp et al. 2011 'Developing a 3-D Digital Heritage Ecosystem: from object to
 Phoebe Mannell, [Far from the Sea](http://farfromthesea.ca) <- former Public History MA student at Carleton. Models of ship-related artefacts from the CSTM with some paradata and instructions for getting the most out of Photoscan.
 
 If you're into arduino, physical computing, that sort of thing - see [Generonimos](http://galaxykate.com/generonimos/editor-dev/)
+
+Flavio Marzo, [Digitising books as objects: The invisible made visible](http://blogs.bl.uk/collectioncare/2018/02/digitising-books-as-objects-the-invisible-made-visible.html)
