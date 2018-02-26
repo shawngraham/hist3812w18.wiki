@@ -1,0 +1,3 @@
+The [Renpy Visual Novel Engine](https://www.renpy.org/) lets you make 'visual novels'. You might recognize the style - text, conversations, choices, anime art style. But that's just a convention; you can build in nearly anything you want (and I believe it should be possible to embed aspects of your module 1 and 2 work). Do the [quickstart](https://www.renpy.org/doc/html/quickstart.html) to learn the basics.
+
+You can find one I made [here](https://github.com/shawngraham/renpy-projects/tree/master/Nile_Diary-1.0-dists); download the zip file and unzip. Here's a game/visual novel set during the war of 1812, available [on Steam](http://store.steampowered.com/app/396860/Over_The_Hills_And_Far_Away/).
