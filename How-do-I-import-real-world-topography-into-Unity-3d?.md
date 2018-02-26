@@ -24,7 +24,13 @@ I went with 1025 in my demo.
 
 9. In the pop-up that opens, have the settings like so: ![](https://cdn-images-1.medium.com/max/600/1*4nNgw8pVj41rRuuBQLQaug.png)
 
+10. In your Unity project, we're going to add a new terrain object from the 'game objects' - 3d object menu.
 
+11. Click on the 'terrain' object in your project's hierarchy. The inspector window for the terrain opens. Click on the gear-wheel icon to get the settings. Scroll down to 'heightmap' and click 'import raw'
 
-. In your Unity project, we're going to add a new terrain object from the 'game objects' - 3d object menu.
+12. Select your `.raw` image file. In the dialog that opens, make sure that the `width` and `height` values are set to the dimensions of your image. In the `terrain size` values, x and z are a bit like latitude and longitude; set them at 2000. The Y value is like altitude; set that to 100. ![](https://cdn-images-1.medium.com/max/800/1*Qw5EKgPfnKADWeI3MT-LNA.png)
+
+13. If you don't like the result, re-import. If there are inexplicable blocks in your heightmap, you might have fiddled with the depth or byte order settings. Don't touch them.
+
+Congratulations: you know have real-world topography in your game. You can add models by just dragging and dropping the obj/mtl/png files into the asset tray at the bottom of your editor.
  
