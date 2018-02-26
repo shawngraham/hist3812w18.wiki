@@ -1,5 +1,7 @@
-[Use this](https://github.com/DigitalCarleton/Prairie). It has a very complete [tutorial](https://github.com/DigitalCarleton/Prairie/wiki/Workflow-walkthrough:-Creating-a-basic-story-with-Prairie) which is where I suggest you start.
+Get [Unity3d](https://unity3d.com/). Then [use this package for Unity 3d from the DH folks at Carleton College](https://github.com/DigitalCarleton/Prairie). It has a very complete [tutorial](https://github.com/DigitalCarleton/Prairie/wiki/Workflow-walkthrough:-Creating-a-basic-story-with-Prairie) which is where I suggest you start. [Unity3d](https://unity3d.com/) is available on the department computers, or you can install it on your own machine for free if it's powerful enough.
 
 Your own 3d models can be loaded into the game by placing the complete model (.obj, .mtl, .png) in the 'assets' folder of your Unity3d project. Unity will recognize the model, and you'll be able to drag and drop it within the game environment to where you want it. Do the tutorial first before trying to bring your own models in.
 
 In the tutorial, there is a discussion about adding triggers and story nodes to a cylinder and a sphere. You would treat your 3d model the same way.
+
+For the 'importing your story from Twine' part of that tutorial, they tell you to add a certain file as a new storyformat. FYI, I'm finding I can't do that using the online version of Twine in Chrome. It seems to work in Firefox, but it definitely works when you install Twine on your machine first.
