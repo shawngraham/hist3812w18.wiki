@@ -58,6 +58,8 @@
 
 [[How can I build an interactive fiction?]]
 
+[[How do I build a visual novel?]]
+
 ### Module 4
 
 [[How do I build a hologram projector?]]
