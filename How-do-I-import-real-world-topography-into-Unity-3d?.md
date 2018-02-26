@@ -39,7 +39,7 @@ Now we're going to follow along with [Nick's blogpost](https://medium.com/@nickf
 
 ![](https://cdn-images-1.medium.com/max/800/1*Qw5EKgPfnKADWeI3MT-LNA.png)
 
-13. If you don't like the result, re-import. If there are inexplicable blocks in your heightmap, you might have fiddled with the depth or byte order settings. Don't touch them.
+13. If you don't like the result - if it feels too cramped, say, re-import and adjust the terrain size values. If there are inexplicable blocks in your heightmap, you might have fiddled with the depth or byte order settings. Don't touch them.
 
 Congratulations: you know have real-world topography in your game. You can add models by just dragging and dropping the obj/mtl/png files into the asset tray at the bottom of your editor.
  
