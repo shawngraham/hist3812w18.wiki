@@ -1,6 +1,6 @@
 Buckle your seat-belt. (Incidentally, the Macs in the Department have all the necessary software already on them, I think).
 
-1. You need a digital elevation file. Let's say you grab some of the [Shuttle Radar Topography Mission](http://dwtkns.com/srtm/). Behind that link is a globe; each tile is a single TIFF grey-scale image, where black is low and white is high. Download the tile you're interested in. Unzip.
+1. You need a digital elevation file. You can google around for such things, or you can generate from a GIS. But let's say you grab some of the [Shuttle Radar Topography Mission](http://dwtkns.com/srtm/). Behind that link is a globe; each tile is a single TIFF grey-scale image, where black is low and white is high. Download the tile you're interested in. Unzip.
 
 2.  [Install MicroDEM and all of its bits and pieces](https://www.usna.edu/Users/oceano/pguth/website/microdem/microdemdown.htm) (the installer wants a whole bunch of other supporting bits; just say yes. MicroDEM is PC software, but I’ve run it on a Mac within [WineBottler](http://winebottler.kronenberg.org/)). If you are on a Mac trying to do this, [read this](https://thecustomizewindows.com/2013/11/installing-wine-or-winebottler-on-os-x-to-run-windows-programs/). 
 
