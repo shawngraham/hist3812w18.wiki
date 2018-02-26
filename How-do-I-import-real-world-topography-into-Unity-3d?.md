@@ -45,4 +45,4 @@ Congratulations: you know have real-world topography in your game. You can add m
 
 ### Postscript
 
-Say you have a historical map or a sketchmap or a bit of artistic whimsy that you want to pull into Unity3d or some other space like Minecraft as a terrain. [This too is possible](https://electricarchaeology.ca/2014/08/21/historical-maps-into-minecraft-my-workflow/)
+Say you have a historical map or a sketchmap or a bit of artistic whimsy that you want to pull into Unity3d or some other space like Minecraft as a terrain. [This too is possible; see path two on this post of mine](https://electricarchaeology.ca/2014/08/21/historical-maps-into-minecraft-my-workflow/) which is entirely indebted to the [NYPL historic maps into minecraft](https://github.com/NYPL/historical-minecraft/) work.
