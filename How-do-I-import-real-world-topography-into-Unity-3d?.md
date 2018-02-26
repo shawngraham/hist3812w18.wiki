@@ -1,6 +1,6 @@
 Buckle your seat-belt. (Incidentally, the Macs in the Department have all the necessary software already on them, I think).
 
-1. You need a digital elevation file. You can google around for such things, or you can generate from a GIS. But let's say you grab some of the [Shuttle Radar Topography Mission](http://dwtkns.com/srtm/). Behind that link is a globe; each tile is a single TIFF grey-scale image, where black is low and white is high. Download the tile you're interested in. Unzip.
+1. You need a digital elevation file (but see postscript below). You can google around for such things, or you can generate from a GIS. But let's say you grab some of the [Shuttle Radar Topography Mission](http://dwtkns.com/srtm/). Behind that link is a globe; each tile is a single TIFF grey-scale image, where black is low and white is high. Download the tile you're interested in. Unzip.
 
 2.  [Install MicroDEM and all of its bits and pieces](https://www.usna.edu/Users/oceano/pguth/website/microdem/microdemdown.htm) (the installer wants a whole bunch of other supporting bits; just say yes. MicroDEM is PC software, but I’ve run it on a Mac within [WineBottler](http://winebottler.kronenberg.org/)). If you are on a Mac trying to do this, [read this](https://thecustomizewindows.com/2013/11/installing-wine-or-winebottler-on-os-x-to-run-windows-programs/). 
 
@@ -42,4 +42,7 @@ Now we're going to follow along with [Nick's blogpost](https://medium.com/@nickf
 13. If you don't like the result - if it feels too cramped, say, re-import and adjust the terrain size values. If there are inexplicable blocks in your heightmap, you might have fiddled with the depth or byte order settings. Don't touch them.
 
 Congratulations: you know have real-world topography in your game. You can add models by just dragging and dropping the obj/mtl/png files into the asset tray at the bottom of your editor.
- 
+
+### Postscript
+
+Say you have a historical map or a sketchmap or a bit of artistic whimsy that you want to pull into Unity3d or some other space like Minecraft as a terrain. [This too is possible](https://electricarchaeology.ca/2014/08/21/historical-maps-into-minecraft-my-workflow/)
