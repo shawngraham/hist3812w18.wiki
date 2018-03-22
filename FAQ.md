@@ -69,3 +69,5 @@
 [[How do I make an alternate reality game?]]
 
 [[How do I make an augmented reality experience?]]
+
+[[How do I build my own geolocated tour?]]
