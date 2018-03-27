@@ -6,7 +6,7 @@ If you are more comfortable working with game editors, the Unity 3d engine has v
 
 **A word on 3d models in HP Reveal**
 
-Unhelpfully, HP Reveal does not take the .obj files that we have been working with so far. Instead, you will have to convert your .obj to **.dae** format. You can do this by opening your model in [Meshlab](http://www.meshlab.net/) and then exporting it to the .dae specification.
+Unhelpfully, HP Reveal does not take the .obj files that we have been working with so far. Instead, you will have to convert your .obj to the Collada **.dae** format. You can do this by opening your model in [Meshlab](http://www.meshlab.net/) and then exporting it to the .dae specification.
 
 Next, you have to create a particular kind of zip file called a **.tar** file. Windows users will need [7zip](http://www.7-zip.org/download.html) to do that. Mac users can use the `tar` command in the terminal ([this](https://www.lifewire.com/tar-file-2622386) might help).
 
