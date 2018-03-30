@@ -9,3 +9,5 @@ Phoebe Mannell, [Far from the Sea](http://farfromthesea.ca) <- former Public His
 If you're into arduino, physical computing, that sort of thing - see [Generonimos](http://galaxykate.com/generonimos/editor-dev/)
 
 Flavio Marzo, [Digitising books as objects: The invisible made visible](http://blogs.bl.uk/collectioncare/2018/02/digitising-books-as-objects-the-invisible-made-visible.html)
+
+Wekinator [http://www.wekinator.org/](http://www.wekinator.org/) "The Wekinator is free, open source software originally created in 2009 by Rebecca Fiebrink. It allows anyone to use machine learning to build new musical instruments, gestural game controllers, computer vision or computer listening systems, and more."
