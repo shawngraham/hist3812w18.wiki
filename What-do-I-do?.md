@@ -12,7 +12,7 @@ This portfolio/reflection/whatever-you-call-it can be very personal, or it can t
 
 You can use whatever platform seems best to achieve the effect you want: [github pages](https://guides.github.com/features/pages/), [Wordpress](https://wordpress.com/), [cuPortfolio](https://cuportfolio.carleton.ca/), [tumblr](https://www.tumblr.com/), [twitter](https://twitter.com), [mastodon](https://joinmastodon.org/) (although these last two will be challenging to use in this way, so be wary) ... it's up to you. It just has to be open, appropriate to your purpose, and visible to me.
 
-How long should it be? That's up to you: but make sure you've addressed the task as compelling and effective as you can. It will be graded as an [unessay](http://people.uleth.ca/~daniel.odonnell/Teaching/the-unessay):
+How long should it be? That's up to you: but make sure you've addressed the task fully, making your piece as compelling and effective as you can. It will be graded as an [unessay](http://people.uleth.ca/~daniel.odonnell/Teaching/the-unessay):
 
 > An unessay is compelling when it shows some combination of the following:
 
