@@ -16,8 +16,8 @@ How long should it be? That's up to you: but make sure you've addressed the task
 
 > An unessay is compelling when it shows some combination of the following:
 
-> + it is as interesting as its topic and approach allows <Br> + it is as complete as its topic and approach allows (it doesn’t leave the audience thinking that important points are being skipped over or ignored) <Br> + it is truthful (any questions, evidence, conclusions, or arguments you raise are honestly and accurately presented)
+> <Br>+ it is as interesting as its topic and approach allows <Br> + it is as complete as its topic and approach allows (it doesn’t leave the audience thinking that important points are being skipped over or ignored) <Br> + it is truthful (any questions, evidence, conclusions, or arguments you raise are honestly and accurately presented)
 
 > In terms of presentation, an unessay is effective when it shows some combination of these attributes:
 
-> + it is readable/watchable/listenable (i.e. the production values are appropriately high and the audience is not distracted by avoidable lapses in presentation) <br> + it is appropriate (i.e. it uses a format and medium that suits its topic and approach) <br> + it is attractive (i.e. it is presented in a way that leads the audience to trust the author and his or her arguments, examples, and conclusions).
+> <Br>+ it is readable/watchable/listenable (i.e. the production values are appropriately high and the audience is not distracted by avoidable lapses in presentation) <br> + it is appropriate (i.e. it uses a format and medium that suits its topic and approach) <br> + it is attractive (i.e. it is presented in a way that leads the audience to trust the author and his or her arguments, examples, and conclusions).
