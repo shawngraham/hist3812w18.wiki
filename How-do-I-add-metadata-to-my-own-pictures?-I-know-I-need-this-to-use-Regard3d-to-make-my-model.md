@@ -6,7 +6,7 @@ b) the database of cameras that Regard3d knows.
 **if you've taken pictures with an actual digital camera, chances are that this information is already present and you're good to go** You'll know if you need to add information if you add a picture set to Regard3d and it says 'NA' beside the picture.
 
 ## Adding metadata to images
-1. Go to [https://www.sno.phy.queensu.ca/~phil/exiftool/index.html](https://www.sno.phy.queensu.ca/~phil/exiftool/index.html) and download the version of the Exiftool appropriate to your computer. 
+1. Go to [https://exiftool.org/](https://exiftool.org/) and download the version of the Exiftool appropriate to your computer. 
  - **Windows users** you need to fully extract the tool from the zipped download. **THEN** you need to rename the file to just `exiftool.exe`. When you extract it, the tool name is `exiftool(-k).exe`. Delete the `(-k)` in the file name. 
  - You need to add data about the camera make, camera model, and focal length to the image files themselves -
  - **Move** the file `exiftool.exe` to the folder where your images are.
